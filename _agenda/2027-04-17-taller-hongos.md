@@ -12,7 +12,7 @@ description: Taller práctico de producción y reproducción de hongos organizad
 ---
 
 <div class="box-cita">
-Los hongos son mucho más que setas: son los grandes conectores de la vida bajo nuestros pies.
+Los hongos  son mucho más que setas: son los grandes conectores de la vida bajo nuestros pies.
 </div>
 
 ## Taller de Producción y Reproducción de Hongos
