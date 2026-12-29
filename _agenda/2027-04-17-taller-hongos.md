@@ -1,27 +1,29 @@
 ---
-title: Cultivo de setas en exterior
+title: Taller de Producción y Reproducción de Hongos
 subtitle: Descubre el mundo de los hongos y aprende a cultivarlos
-start-date: 2026-12-12
-end-date: 2026-12-12
-formatted-date: 12 de diciembre de 2026
+start-date: 2027-04-17
+end-date: 2027-04-17
+formatted-date: 17 de abril de 2027
 cover-img: /assets/img/agenda/cultivo-setas.jpg
 in-home: true
 inscription: true
 taller: true
-description: Taller práctico de cultivo de setas en exterior organizado por Torre Escribana y AVA. Aprende a cultivar micelio, preparar sustratos, inocular troncos y favorecer los hongos beneficiosos del suelo.
+description: Taller práctico de producción y reproducción de hongos organizado por Torre Escribana y AVA. Aprende a cultivar micelio, preparar sustratos, inocular troncos y favorecer los hongos beneficiosos del suelo. Comida ecológica incluida.
 ---
 
 <div class="box-cita">
 Los hongos son mucho más que setas: son los grandes conectores de la vida bajo nuestros pies.
 </div>
 
-## Cultivo de setas en exterior
+## Taller de Producción y Reproducción de Hongos
 
 ### Una jornada para conocer, experimentar y aprender a cultivar hongos
 
 Los hongos son fundamentales para la vida del suelo: descomponen materia orgánica, reciclan nutrientes y establecen relaciones de simbiosis con las plantas. Pero además, ¡podemos aprender a cultivarlos!
 
 En este **taller teórico-práctico** descubriremos cómo viven y se desarrollan los hongos, aprenderemos técnicas de micocultivo que podemos reproducir en casa y exploraremos su importancia para la fertilidad del suelo y la regeneración de los ecosistemas.
+
+Compartiremos una jornada de aprendizaje, experimentación y convivencia, con **comida ecológica incluida**.
 
 <div style="text-align:center; margin:30px auto;">
 
@@ -77,10 +79,9 @@ Conoceremos las condiciones de incubación, los cuidados necesarios y las estrat
 - Experiencia práctica en aislamiento de micelio y cultivo sobre madera.
 - Conocimientos para iniciar tus propios cultivos de setas.
 - Estrategias para favorecer los hongos beneficiosos en el suelo.
+- Una jornada compartida con comida ecológica incluida.
 
 ## Información del taller
-
-<h2>Información del taller</h2>
 
 <div class="box-success" style="padding:20px 25px;">
 
@@ -89,7 +90,7 @@ Conoceremos las condiciones de incubación, los cuidados necesarios y las estrat
   </p>
 
   <p style="margin:0 0 10px 0;">
-    <strong>Fecha:</strong> Sábado 12 de diciembre de 2026.
+    <strong>Fecha:</strong> Sábado 17 de abril de 2027.
   </p>
 
   <p style="margin:0 0 10px 0;">
@@ -97,11 +98,23 @@ Conoceremos las condiciones de incubación, los cuidados necesarios y las estrat
   </p>
 
   <p style="margin:0 0 10px 0;">
-    <strong>Precio general:</strong> 90 € por persona. 75 € para inscritos antes del 28 de noviembre
+    <strong>Comida:</strong> Comida ecológica incluida en el precio.
   </p>
 
   <p style="margin:0 0 10px 0;">
-    <strong>Precio reducido:</strong> 65 € para personas desempleadas o en situación de vulnerabilidad (antes del 28 de noviembre).
+    <strong>Precio general:</strong> 85 € por persona.
+  </p>
+
+  <p style="margin:0 0 10px 0;">
+    <strong>Precio reducido:</strong> 65 € para personas desempleadas o en situación de vulnerabilidad.
+  </p>
+
+  <p style="margin:0 0 10px 0;">
+    <strong>Descuento por inscripción anticipada:</strong> 5 € de descuento para quienes se inscriban hasta el 28 de febrero de 2027 (incluido).
+  </p>
+
+  <p style="margin:0 0 15px 0;">
+    <strong>Precios anticipados:</strong> 80 € general y 60 € reducido.
   </p>
 
   <p style="margin:0;">
@@ -113,7 +126,7 @@ Conoceremos las condiciones de incubación, los cuidados necesarios y las estrat
 
 ### ¿A quién va dirigido?
 
-A cualquier persona interesada en el cultivo de setas, la permacultura, la agroecología o la vida del suelo. **No es necesario tener conocimientos previos**, solo ganas de aprender y experimentar.
+A cualquier persona interesada en el cultivo de hongos, la permacultura, la agroecología o la vida del suelo. **No es necesario tener conocimientos previos**, solo ganas de aprender y experimentar.
 
 ## Inscripciones
 
@@ -136,4 +149,3 @@ Si quieres participar en esta jornada, completa el siguiente formulario de inscr
     puedes abrirlo directamente aquí.
   </a>
 </p>
-
